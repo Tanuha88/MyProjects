@@ -1,0 +1,8 @@
+*.tmp
+*.log
+*.class
+*.exe
+bin/
+obj/
+.idea/
+.vscode/
